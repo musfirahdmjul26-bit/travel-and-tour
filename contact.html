@@ -1,0 +1,87 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact Us | Rayan-Al-Harmain Travel & Tours</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+<body>
+<header class="site-header">
+  <a class="brand" href="index.html"><span class="brand-mark"><i class="fa-solid fa-kaaba"></i></span><span class="brand-name">RAYAN <b>AL-HARMAIN</b><small>TRAVEL & TOURS</small></span></a>
+  <nav class="main-nav"><a href="index.html">Home</a><a href="about.html">About Us</a><a href="tours.html">Tours & Packages</a><a class="active" href="contact.html">Contact</a><a class="nav-cta" href="#enquiry-form">Book Your Journey <i class="fa-solid fa-arrow-right"></i></a></nav>
+</header>
+
+<main>
+<section class="page-hero contact-hero">
+  <div class="page-hero-content"><span class="eyebrow">WE ARE HERE TO HELP</span><h1>Let's Talk About <em>Your Journey.</em></h1><p>Have a question about Hajj, Umrah or a travel package? Send us your enquiry.</p></div>
+</section>
+
+<section class="section contact-section">
+  <div class="contact-info">
+    <span class="eyebrow">GET IN TOUCH</span>
+    <h2>We'd love to hear <em>from you.</em></h2>
+    <p>Share your travel plans or questions with us. Our team can help you understand the next steps.</p>
+    <div class="contact-detail"><span class="detail-icon"><i class="fa-solid fa-location-dot"></i></span><div><h3>Our Location</h3><p>Karachi, Sindh, Pakistan</p></div></div>
+    <div class="contact-detail"><span class="detail-icon"><i class="fa-regular fa-envelope"></i></span><div><h3>Email Address</h3><a href="mailto:musfirah_dmjul26@aptechgdn.net">musfirah_dmjul26@aptechgdn.net</a></div></div>
+    <div class="contact-detail"><span class="detail-icon"><i class="fa-solid fa-clock"></i></span><div><h3>Enquiry Hours</h3><p>Please email us and we will respond as soon as possible.</p></div></div>
+    <div class="contact-social"><h3>Connect With Us</h3><div class="social-links"><a href="https://www.facebook.com/" target="_blank" rel="noopener" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a><a href="https://www.instagram.com/" target="_blank" rel="noopener" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a><a href="https://www.youtube.com/" target="_blank" rel="noopener" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a><a href="https://www.whatsapp.com/" target="_blank" rel="noopener" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a></div></div>
+  </div>
+
+  <div class="form-card" id="enquiry-form">
+    <span class="eyebrow">TRAVEL ENQUIRY</span>
+    <h2>Start Your <em>Application.</em></h2>
+    <p class="form-intro">Fill in the details below and send us your enquiry.</p>
+    <form action="https://formsubmit.co/musfirah_dmjul26@aptechgdn.net" method="POST">
+      <input type="hidden" name="_subject" value="New Travel Enquiry - Rayan Al Harmain">
+      <input type="hidden" name="_template" value="table">
+      <input type="hidden" name="_captcha" value="true">
+      <input type="hidden" name="_next" value="contact.html?submitted=true#enquiry-form">
+
+      <div class="form-row">
+        <div class="form-group"><label for="full-name">Full Name *</label><input id="full-name" type="text" name="Full Name" placeholder="Enter your full name" required minlength="2"></div>
+        <div class="form-group"><label for="email">Email Address *</label><input id="email" type="email" name="Email Address" placeholder="example@email.com" required></div>
+      </div>
+      <div class="form-row">
+        <div class="form-group"><label for="phone">Phone Number *</label><input id="phone" type="tel" name="Phone Number" placeholder="+92 3XX XXXXXXX" required></div>
+        <div class="form-group"><label for="service">Interested In *</label>
+          <select id="service" name="Travel Service" required>
+            <option value="" disabled selected>Select a service</option>
+            <option>Umrah Package</option><option>Hajj Guidance</option><option>International Tour</option><option>Family / Group Travel</option><option>Other Enquiry</option>
+          </select>
+        </div>
+      </div>
+      <div class="form-row">
+        <div class="form-group"><label for="travel-date">Preferred Travel Date</label><input id="travel-date" type="date" name="Preferred Travel Date"></div>
+        <div class="form-group"><label for="travellers">Number of Travellers</label><input id="travellers" type="number" name="Number of Travellers" min="1" max="100" placeholder="e.g. 2"></div>
+      </div>
+      <div class="form-group"><label for="destination">Preferred Destination</label><input id="destination" type="text" name="Preferred Destination" placeholder="e.g. Makkah, Madinah, Dubai"></div>
+      <div class="form-group"><label for="message">Your Message *</label><textarea id="message" name="Message" rows="5" placeholder="Tell us about your travel requirements..." required minlength="10"></textarea></div>
+      <label class="consent"><input type="checkbox" required> <span>I confirm that the information provided is correct and may be used to respond to my enquiry.</span></label>
+      <button class="btn btn-gold submit-btn" type="submit">Submit Enquiry <i class="fa-solid fa-paper-plane"></i></button>
+      <p class="form-note">Your information will be sent to our enquiry email. Please do not include passport numbers or sensitive payment details in this form.</p>
+    </form>
+  </div>
+</section>
+
+<section class="section map-section">
+  <div class="section-topline"><div><span class="eyebrow">FIND US IN PAKISTAN</span><h2>Our Location in <em>Karachi.</em></h2></div></div>
+  <div class="map-frame"><iframe title="Map of Karachi, Pakistan" src="https://maps.google.com/maps?q=Karachi%2C%20Pakistan&t=&z=12&ie=UTF8&iwloc=&output=embed" width="100%" height="420" style="border:0" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe></div>
+  <p class="map-caption"><i class="fa-solid fa-location-dot"></i> Karachi, Sindh, Pakistan</p>
+</section>
+</main>
+
+<footer class="site-footer">
+  <div class="footer-main">
+    <div class="footer-about"><a class="brand footer-brand" href="index.html"><span class="brand-mark"><i class="fa-solid fa-kaaba"></i></span><span class="brand-name">RAYAN <b>AL-HARMAIN</b><small>TRAVEL & TOURS</small></span></a><p>Helping you plan meaningful journeys with comfort, care and confidence.</p><div class="social-links"><a href="https://www.facebook.com/" target="_blank" rel="noopener" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a><a href="https://www.instagram.com/" target="_blank" rel="noopener" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a><a href="https://www.youtube.com/" target="_blank" rel="noopener" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a><a href="https://www.whatsapp.com/" target="_blank" rel="noopener" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a></div></div>
+    <div class="footer-column"><h4>Explore</h4><a href="index.html">Home</a><a href="about.html">About Us</a><a href="tours.html">Tours & Packages</a><a href="contact.html">Contact Us</a></div>
+    <div class="footer-column"><h4>Our Services</h4><a href="tours.html">Umrah Packages</a><a href="tours.html">Hajj Guidance</a><a href="tours.html">International Tours</a><a href="contact.html">Travel Enquiries</a></div>
+    <div class="footer-column"><h4>Get In Touch</h4><p><i class="fa-solid fa-location-dot"></i> Karachi, Pakistan</p><a href="mailto:musfirah_dmjul26@aptechgdn.net"><i class="fa-regular fa-envelope"></i> Email Us</a><a href="#enquiry-form">Send an Enquiry</a></div>
+  </div>
+  <div class="footer-bottom"><span>© 2026 Rayan-Al-Harmain Travel & Tours. All rights reserved.</span><span>Made for journeys that matter.</span></div>
+</footer>
+</body>
+</html>
